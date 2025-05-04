@@ -5,5 +5,5 @@ epub采取的是混合架构，模块化设计与集成设计相结合的一种�
 基于Streamlit构建但不知为什么始终死活无法显示内容。
 ![页面 1@1x](https://github.com/user-attachments/assets/0480c208-c7c5-43f1-befc-f161a283d7bc)
 ![页面 1@2x](https://github.com/user-attachments/assets/2b5e41f4-7b46-42b9-8193-0edb464fe277)
-
+各位二次开发者可以在维基添加新的内容来完善项目内容。
 
